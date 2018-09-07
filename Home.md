@@ -1,11 +1,12 @@
-**此软件适合在qq空间中做推广，增加点击量的同事使用**
+> **此软件适合在qq空间中做推广，增加点击量的同事使用**
+
+![](images/1.png)
 
 ### 技术架构：
 1. nw.js
 2. jquery
 3. element-ui
 
-![](images/1.png)
 ### 安装步骤
 1. 下载nw.js ,根据自己系统下载相应版本即可，官网：https://nwjs.io/ ，若自己需要二次开发，请下载SDK版本，方可开启debug，使用方法详见官网，不再阐述
 2. 克隆apqq_space,复制到nw.js目录，启动cmd，进入当前目录，执行 npm install 安装依赖
